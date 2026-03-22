@@ -1,0 +1,60 @@
+.time-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-3);
+    margin-top: var(--space-5);
+}
+
+.time-slot {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-1);
+    padding: var(--space-4) var(--space-3);
+    background: var(--color-surface);
+    border: 2px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    cursor: pointer;
+    transition: all var(--transition-base);
+}
+
+.time-slot:hover:not(:disabled) {
+    border-color: var(--color-primary-light);
+    background: var(--color-primary-bg);
+    transform: translateY(-1px);
+    box-shadow: var(--shadow-md);
+}
+
+.time-slot.selected {
+    border-color: var(--color-primary);
+    background: var(--color-primary);
+    color: var(--color-text-inverse);
+    box-shadow: var(--shadow-md);
+}
+
+.time-slot.unavailable {
+    background: var(--color-bg-warm);
+    border-color: var(--color-border-light);
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+.time-slot-time {
+    font-family: var(--font-serif);
+    font-size: var(--text-xl);
+    font-weight: 600;
+}
+
+.time-slot-status {
+    font-size: var(--text-xs);
+    opacity: 0.8;
+}
+
+.time-slot.selected .time-slot-status {
+    color: var(--color-text-inverse);
+    opacity: 0.9;
+}
+
+.time-slot.unavailable .time-slot-status {
+    color: var(--color-text-light);
+}
