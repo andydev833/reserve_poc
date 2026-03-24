@@ -63,7 +63,7 @@ export default function CustomerInfo() {
                         <polyline points="15 18 9 12 15 6" />
                     </svg>
                 </button>
-                <span className="logo">Studio Reserve</span>
+                <span className="logo">Studio Ueji</span>
             </div>
 
             <div className="progress-bar">

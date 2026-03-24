@@ -15,7 +15,7 @@ export default function ReservationDetail() {
         return (
             <div className="admin-layout">
                 <header className="admin-header">
-                    <span className="logo">Studio Reserve</span>
+                    <span className="logo">Studio Ueji</span>
                     <nav className="nav">
                         <Link to="/admin" className="nav-link">予約一覧</Link>
                         <Link to="/admin/schedule" className="nav-link">スケジュール</Link>
@@ -35,7 +35,7 @@ export default function ReservationDetail() {
     return (
         <div className="admin-layout">
             <header className="admin-header">
-                <span className="logo">Studio Reserve</span>
+                <span className="logo">Studio Ueji</span>
                 <nav className="nav">
                     <Link to="/admin" className={`nav-link ${location.pathname === '/admin' ? 'active' : ''}`}>予約一覧</Link>
                     <Link to="/admin/schedule" className={`nav-link ${location.pathname === '/admin/schedule' ? 'active' : ''}`}>スケジュール</Link>

@@ -26,7 +26,7 @@ export default function Complete() {
     return (
         <div className="booking-layout">
             <div className="booking-header">
-                <span className="logo">Studio Reserve</span>
+                <span className="logo">Studio Ueji</span>
             </div>
 
             <div className="progress-bar">
